@@ -7,10 +7,10 @@
 Summary:	A daemon to record and keep track of system uptimes
 Name:		uptimed
 Version:	0.3.17
-Release:	3
+Release:	4
 License:	GPLv2+
 Group:		Monitoring
-URL:		https://podgorny.cz/moin/Uptimed
+URL:		https://github.com/rpodgorny/uptimed
 Source0:	http://podgorny.cz/uptimed/releases/%{name}-%{version}.tar.bz2
 Source2:	%{name}.init.systemd
 Patch0:		uptimed-makefile.patch
